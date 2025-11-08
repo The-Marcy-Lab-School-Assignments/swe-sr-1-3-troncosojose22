@@ -24,4 +24,22 @@ Explain the difference between the methods and explain when you would choose one
 
 ### Response
 
-Add your response here...
+The `findIndex` **method** of **array** **instances**, takes as input a **callback function** that will execute for each **element** in the array, until the first element that passes the provided test in this function. `findIndex` will **return** the **index** number of the first element that passes the test, if no element is found it will return -1.
+
+The `indexOf` method of array instances, takes as input an element, and will check each element of the array. It will return the first index at which the inputted element can be found inside the array, if the element is not found -1 is returned instead. 
+
+I would choose `findIndex` if I had to find a number that passes a certain condition. For example, if given an array of numbers I had to find the index of the first number that is greater than 100, I would do the following:
+
+```js
+const numbers = [20, 33, 191 ,42, 77];
+
+const indexOverOneHundred = numbers.findIndex((number) => number > 100); // index: 2 
+```
+
+The `indexOf` method would work better if I had to find the index of a specific number inside of this array, for example:
+
+```js
+const numbers = [20, 33, 191 ,42, 77];
+
+const indexOfTwenty = numbers.findIndex(20); // index: 0
+```
